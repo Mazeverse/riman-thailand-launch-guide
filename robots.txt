@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://riman-thailand-launch-guide.vercel.app/sitemap.xml
